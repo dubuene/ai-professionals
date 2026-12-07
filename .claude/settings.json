@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(firebase --version)",
+      "PowerShell(firebase projects:create sitecrenshaw)",
+      "PowerShell(firebase projects:list)"
+    ]
+  }
+}
